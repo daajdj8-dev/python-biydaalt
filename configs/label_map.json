@@ -1,0 +1,55 @@
+{
+  "project_name": "mongolian_sign_letter_translator",
+  "language": "mn",
+  "alphabet_type": "mongolian_cyrillic",
+  "total_letters": 35,
+  "labels": [
+    { "id": 0, "letter_upper": "А", "letter_lower": "а", "latin_key": "A", "type": "static", "hands": 1 },
+    { "id": 1, "letter_upper": "Б", "letter_lower": "б", "latin_key": "B", "type": "static", "hands": 1 },
+    { "id": 2, "letter_upper": "В", "letter_lower": "в", "latin_key": "V", "type": "static", "hands": 1 },
+    { "id": 3, "letter_upper": "Г", "letter_lower": "г", "latin_key": "G", "type": "static", "hands": 1 },
+    { "id": 4, "letter_upper": "Д", "letter_lower": "д", "latin_key": "D", "type": "static", "hands": 1 },
+    { "id": 5, "letter_upper": "Е", "letter_lower": "е", "latin_key": "E", "type": "static", "hands": 1 },
+    { "id": 6, "letter_upper": "Ё", "letter_lower": "ё", "latin_key": "YO", "type": "static", "hands": 1 },
+    { "id": 7, "letter_upper": "Ж", "letter_lower": "ж", "latin_key": "J", "type": "static", "hands": 1 },
+    { "id": 8, "letter_upper": "З", "letter_lower": "з", "latin_key": "Z", "type": "static", "hands": 1 },
+    { "id": 9, "letter_upper": "И", "letter_lower": "и", "latin_key": "I", "type": "static", "hands": 1 },
+    { "id": 10, "letter_upper": "Й", "letter_lower": "й", "latin_key": "YI", "type": "dynamic", "hands": 1 },
+    { "id": 11, "letter_upper": "К", "letter_lower": "к", "latin_key": "K", "type": "static", "hands": 1 },
+    { "id": 12, "letter_upper": "Л", "letter_lower": "л", "latin_key": "L", "type": "static", "hands": 1 },
+    { "id": 13, "letter_upper": "М", "letter_lower": "м", "latin_key": "M", "type": "static", "hands": 1 },
+    { "id": 14, "letter_upper": "Н", "letter_lower": "н", "latin_key": "N", "type": "static", "hands": 1 },
+    { "id": 15, "letter_upper": "О", "letter_lower": "о", "latin_key": "O", "type": "static", "hands": 1 },
+    { "id": 16, "letter_upper": "Ө", "letter_lower": "ө", "latin_key": "OE", "type": "static", "hands": 1 },
+    { "id": 17, "letter_upper": "П", "letter_lower": "п", "latin_key": "P", "type": "static", "hands": 1 },
+    { "id": 18, "letter_upper": "Р", "letter_lower": "р", "latin_key": "R", "type": "static", "hands": 1 },
+    { "id": 19, "letter_upper": "С", "letter_lower": "с", "latin_key": "S", "type": "static", "hands": 1 },
+    { "id": 20, "letter_upper": "Т", "letter_lower": "т", "latin_key": "T", "type": "static", "hands": 1 },
+    { "id": 21, "letter_upper": "У", "letter_lower": "у", "latin_key": "U", "type": "static", "hands": 1 },
+    { "id": 22, "letter_upper": "Ү", "letter_lower": "ү", "latin_key": "UE", "type": "static", "hands": 1 },
+    { "id": 23, "letter_upper": "Ф", "letter_lower": "ф", "latin_key": "F", "type": "static", "hands": 1 },
+    { "id": 24, "letter_upper": "Х", "letter_lower": "х", "latin_key": "KH", "type": "static", "hands": 1 },
+    { "id": 25, "letter_upper": "Ц", "letter_lower": "ц", "latin_key": "TS", "type": "static", "hands": 1 },
+    { "id": 26, "letter_upper": "Ч", "letter_lower": "ч", "latin_key": "CH", "type": "static", "hands": 1 },
+    { "id": 27, "letter_upper": "Ш", "letter_lower": "ш", "latin_key": "SH", "type": "static", "hands": 1 },
+    { "id": 28, "letter_upper": "Щ", "letter_lower": "щ", "latin_key": "SCH", "type": "dynamic", "hands": 1 },
+    { "id": 29, "letter_upper": "Ъ", "letter_lower": "ъ", "latin_key": "HARD", "type": "static", "hands": 1 },
+    { "id": 30, "letter_upper": "Ы", "letter_lower": "ы", "latin_key": "Y", "type": "static", "hands": 1 },
+    { "id": 31, "letter_upper": "Ь", "letter_lower": "ь", "latin_key": "SOFT", "type": "static", "hands": 1 },
+    { "id": 32, "letter_upper": "Э", "letter_lower": "э", "latin_key": "EH", "type": "static", "hands": 1 },
+    { "id": 33, "letter_upper": "Ю", "letter_lower": "ю", "latin_key": "YU", "type": "dynamic", "hands": 1 },
+    { "id": 34, "letter_upper": "Я", "letter_lower": "я", "latin_key": "YA", "type": "dynamic", "hands": 1 },
+
+    { "id": 35, "letter_upper": "NO_SIGN", "letter_lower": "no_sign", "latin_key": "NO_SIGN", "type": "none", "hands": 0 },
+    { "id": 36, "letter_upper": "SPACE", "letter_lower": "space", "latin_key": "SPACE", "type": "static", "hands": 1 },
+    { "id": 37, "letter_upper": "DELETE", "letter_lower": "delete", "latin_key": "DELETE", "type": "dynamic", "hands": 1 }
+  ],
+  "notes": {
+    "important": [
+      "type=dynamic гэж түр тэмдэглэсэн үсгүүдийг заавал бодит дохионы стандарттай тулгаж шалгана.",
+      "hands=1 гэж анхдагч байдлаар өгсөн. Хэрэв бодит дохио 2 гар шаардвал дараа нь 2 болгож шинэчилнэ.",
+      "NO_SIGN класс заавал хэрэгтэй. Үгүй бол систем байнга нэг үсэг таах магадлалтай.",
+      "SPACE болон DELETE нь текст бүрдүүлэх realtime системд хэрэгтэй тусгай класс."
+    ]
+  }
+}
